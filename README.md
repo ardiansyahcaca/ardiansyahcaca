@@ -1,7 +1,12 @@
 ## Hi there 👋
 
-<!--
-**ardiansyahcaca/ardiansyahcaca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=ardiansyahcaca&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/wordmark?username=ardiansyahcaca&theme=github-dark" alt="ardiansyahcaca wordmark visual" /></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/portrait?username=ardiansyahcaca&theme=github-dark&mode=light" /></picture>
+</p>
 
 Here are some ideas to get you started:
 

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Tentang Caca Ardiansyah</title>
+  <desc id="svgDesc">Sekilas tentang Caca: siswa kelas 12 RPL di SMKN 1 Banjar, fokus pada web, aplikasi, dan game, serta menekuni desain dan fotografi.</desc>
+  <defs>
+    <style>
+      
+      .fade { opacity: 0; animation: fadeUp .65s cubic-bezier(.22, 1, .36, 1) both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(7px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .fade, .pulse, .blink, .cell, .bar {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="149" rx="16.5" fill="#0a0a0a" stroke="#272724"/>
+  <line x1="282" y1="32" x2="282" y2="118" stroke="#272724"/>
+  <line x1="546" y1="32" x2="546" y2="118" stroke="#272724"/>
+  <g class="fade" style="animation-delay:0.08s">
+    <text x="38" y="43" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#8a8a83" letter-spacing="2.2">01 / SEKARANG</text>
+    <text x="37" y="81" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" fill="#f1eee4">Siswa kelas 12 RPL</text>
+    <text x="38" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8a8a83">SMKN 1 Banjar, Jawa Barat</text>
+  </g>
+  <g class="fade" style="animation-delay:0.17s">
+    <text x="302" y="43" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#8a8a83" letter-spacing="2.2">02 / FOKUS</text>
+    <text x="301" y="81" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" fill="#f1eee4">Web, Aplikasi &amp; Game</text>
+    <text x="302" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8a8a83">Full stack web dan game 2D</text>
+  </g>
+  <g class="fade" style="animation-delay:0.26s">
+    <text x="566" y="43" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#8a8a83" letter-spacing="2.2">03 / DI LUAR LAYAR</text>
+    <text x="565" y="81" font-family="Georgia, 'Times New Roman', serif" font-size="19.5" fill="#f1eee4">Desain &amp; Fotografi</text>
+    <text x="566" y="104" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8a8a83">Eksplorasi visual dan cerita</text>
+  </g>
+</svg>

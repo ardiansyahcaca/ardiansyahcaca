@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Mari berkarya bersama</title>
+  <desc id="svgDesc">Terbuka untuk kolaborasi dalam pengembangan web, game, dan desain UI/UX. Portfolio: ardiansyahcaca.vercel.app</desc>
+  <defs>
+    <style>
+      
+      .fade { opacity: 0; animation: fadeUp .65s cubic-bezier(.22, 1, .36, 1) both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(7px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .fade, .pulse, .blink, .cell, .bar {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="839" height="111" rx="16.5" fill="#0a0a0a" stroke="#272724"/>
+  <g class="fade" style="animation-delay:.05s">
+    <text x="420" y="36" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.6" fill="#8a8a83" letter-spacing="2.4" text-anchor="middle">LET&apos;S BUILD SOMETHING TOGETHER</text>
+    <text x="420" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17.5" fill="#f1eee4">Terbuka untuk kolaborasi dalam pengembangan web, game, dan desain UI/UX.</text>
+    <text x="420" y="92" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.4" fill="#6d6d67" letter-spacing="1.3" text-anchor="middle">ardiansyahcaca.vercel.app   /   github.com/ardiansyahcaca   /   Banjar, Jawa Barat</text>
+  </g>
+</svg>

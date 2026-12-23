@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Caca Ardiansyah - Web &amp; Game Developer</title>
+  <desc id="svgDesc">Editorial hero banner for Caca Ardiansyah, a web and game developer and software engineering student at SMKN 1 Banjar.</desc>
+  <defs>
+    <style>
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: .55; }
+        70%, 100% { transform: scale(2.7); opacity: 0; }
+      }
+    
+      
+      .fade { opacity: 0; animation: fadeUp .65s cubic-bezier(.22, 1, .36, 1) both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(7px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .fade, .pulse, .blink, .cell, .bar {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+
+    </style>
+    <linearGradient id="heroWarm" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1eee4" stop-opacity=".10"/>
+      <stop offset=".55" stop-color="#f1eee4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="heroRadial" cx="84%" cy="16%" r="68%">
+      <stop offset="0" stop-color="#f1eee4" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#f1eee4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="heroGrid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#1b1b18" stroke-width="1"/>
+    </pattern>
+    <clipPath id="heroClip"><rect width="840" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#heroClip)">
+    <rect width="840" height="300" fill="#0a0a0a"/>
+    <rect width="840" height="300" fill="url(#heroGrid)" opacity=".55"/>
+    <rect width="840" height="300" fill="url(#heroWarm)"/>
+    <rect width="840" height="300" fill="url(#heroRadial)"/>
+  </g>
+  <rect x=".5" y=".5" width="839" height="299" rx="17.5" fill="none" stroke="#272724"/>
+  <g class="fade" style="animation-delay:.04s">
+    <circle cx="49" cy="43" r="3" fill="#f1eee4"/>
+    <circle cx="49" cy="43" r="3" fill="none" stroke="#f1eee4" stroke-width="1" class="pulse"/>
+    <text x="60" y="46.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#b6b6af" letter-spacing="2">OPEN TO COLLABORATION</text>
+  </g>
+  <text x="44" y="84" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="10.5" fill="#8a8a83" letter-spacing="3" class="fade" style="animation-delay:.10s">WEB &amp; GAME DEVELOPER</text>
+  <text class="fade" style="animation-delay:.18s" x="42" y="155" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#f1eee4" letter-spacing="-1.5">Caca <tspan font-style="italic" fill="#d6d3c9">Ardiansyah</tspan></text>
+  <text x="45" y="190" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#c7c4bb" class="fade" style="animation-delay:.26s">Siswa Rekayasa Perangkat Lunak di SMKN 1 Banjar, Jawa Barat.</text>
+  <text x="45" y="211" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a8a83" class="fade" style="animation-delay:.32s">Memadukan pemrograman, desain digital, dan fotografi</text>
+  <text x="45" y="228" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8a8a83" class="fade" style="animation-delay:.35s">menjadi karya digital yang fungsional dan bermakna.</text>
+  <g class="fade" style="animation-delay:.40s">
+    <rect x="44" y="246" width="111.8" height="26" rx="13" fill="#101010" stroke="#272724"/><text x="99.9" y="262.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.2" fill="#b6b6af" font-weight="600" letter-spacing="1.1" text-anchor="middle">WEB DEVELOPMENT</text>
+    <rect x="162.8" y="246" width="117.6" height="26" rx="13" fill="#101010" stroke="#272724"/><text x="221.6" y="262.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.2" fill="#b6b6af" font-weight="600" letter-spacing="1.1" text-anchor="middle">GAME DEVELOPMENT</text>
+    <rect x="287.4" y="246" width="94.2" height="26" rx="13" fill="#101010" stroke="#272724"/><text x="334.5" y="262.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.2" fill="#b6b6af" font-weight="600" letter-spacing="1.1" text-anchor="middle">UI/UX DESIGN</text>
+    <rect x="388.59999999999997" y="246" width="88.3" height="26" rx="13" fill="#101010" stroke="#272724"/><text x="432.7" y="262.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.2" fill="#b6b6af" font-weight="600" letter-spacing="1.1" text-anchor="middle">PHOTOGRAPHY</text>
+  </g>
+  <g class="fade" style="animation-delay:.32s">
+    <rect x="588" y="44" width="212" height="214" rx="12" fill="#0f0f0e" stroke="#272724"/>
+    <path d="M588,56 a12,12 0 0 1 12,-12 h188 a12,12 0 0 1 12,12 v14 h-212 z" fill="#141412"/>
+    <line x1="588" y1="70" x2="800" y2="70" stroke="#272724"/>
+    <circle cx="602" cy="57" r="2.8" fill="#3b3a35"/>
+    <circle cx="614" cy="57" r="2.8" fill="#6d6d67"/>
+    <circle cx="626" cy="57" r="2.8" fill="#b6b6af"/>
+    <text x="694.0" y="60.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="7.6" fill="#6d6d67" text-anchor="middle">caca@portfolio: ~</text>
+    <text x="602" y="94" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#6d6d67">$ whoami</text>
+    <text x="602" y="110" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#f1eee4" font-weight="700">caca ardiansyah</text>
+    <text x="602" y="142" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#6d6d67">$ cat focus.txt</text>
+    <text x="602" y="158" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#b6b6af">web . game . design</text>
+    <text x="602" y="190" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#6d6d67">$ ls stack/</text>
+    <text x="602" y="206" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#b6b6af">react laravel flutter</text>
+    <text x="602" y="222" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#b6b6af">c# mysql figma</text>
+    <text x="602" y="239" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="9.2" fill="#f1eee4" font-weight="700">$</text>
+    <rect x="614" y="228.5" width="5.6" height="11.5" fill="#f1eee4" class="blink"/>
+  </g>
+</svg>

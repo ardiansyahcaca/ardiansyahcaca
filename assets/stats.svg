@@ -70,43 +70,43 @@
   <g class="fade" style="animation-delay:0.34s">
     <text x="36" y="255" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">TypeScript</text>
     <rect x="152" y="248" width="560" height="7" rx="3.5" fill="#171715"/>
-    <rect class="bar" x="152" y="248" width="217.37" height="7" rx="3.5" fill="#f1eee4" style="animation-delay:0.46s"/>
-    <text x="804" y="254.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">38.8%</text>
+    <rect class="bar" x="152" y="248" width="211.98" height="7" rx="3.5" fill="#f1eee4" style="animation-delay:0.46s"/>
+    <text x="804" y="254.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">37.9%</text>
   </g>
   <g class="fade" style="animation-delay:0.39s">
     <text x="36" y="280" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">Blade</text>
     <rect x="152" y="273" width="560" height="7" rx="3.5" fill="#171715"/>
-    <rect class="bar" x="152" y="273" width="171.71" height="7" rx="3.5" fill="#d6d3c9" style="animation-delay:0.51s"/>
-    <text x="804" y="279.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">30.7%</text>
+    <rect class="bar" x="152" y="273" width="167.45" height="7" rx="3.5" fill="#d6d3c9" style="animation-delay:0.51s"/>
+    <text x="804" y="279.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">29.9%</text>
   </g>
   <g class="fade" style="animation-delay:0.44s">
     <text x="36" y="305" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">PHP</text>
     <rect x="152" y="298" width="560" height="7" rx="3.5" fill="#171715"/>
-    <rect class="bar" x="152" y="298" width="137.30" height="7" rx="3.5" fill="#b6b6af" style="animation-delay:0.56s"/>
-    <text x="804" y="304.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">24.5%</text>
+    <rect class="bar" x="152" y="298" width="133.89" height="7" rx="3.5" fill="#b6b6af" style="animation-delay:0.56s"/>
+    <text x="804" y="304.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">23.9%</text>
   </g>
   <g class="fade" style="animation-delay:0.49s">
-    <text x="36" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">CSS</text>
+    <text x="36" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">Python</text>
     <rect x="152" y="323" width="560" height="7" rx="3.5" fill="#171715"/>
-    <rect class="bar" x="152" y="323" width="12.92" height="7" rx="3.5" fill="#8a8a83" style="animation-delay:0.61s"/>
-    <text x="804" y="329.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">2.3%</text>
+    <rect class="bar" x="152" y="323" width="21.78" height="7" rx="3.5" fill="#8a8a83" style="animation-delay:0.61s"/>
+    <text x="804" y="329.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">3.9%</text>
   </g>
   <g class="fade" style="animation-delay:0.54s">
-    <text x="36" y="355" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">Python</text>
+    <text x="36" y="355" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">CSS</text>
     <rect x="152" y="348" width="560" height="7" rx="3.5" fill="#171715"/>
-    <rect class="bar" x="152" y="348" width="8.08" height="7" rx="3.5" fill="#6d6d67" style="animation-delay:0.66s"/>
-    <text x="804" y="354.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">1.4%</text>
+    <rect class="bar" x="152" y="348" width="12.60" height="7" rx="3.5" fill="#6d6d67" style="animation-delay:0.66s"/>
+    <text x="804" y="354.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">2.3%</text>
   </g>
   <g class="fade" style="animation-delay:0.59s">
     <text x="36" y="380" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">JavaScript</text>
     <rect x="152" y="373" width="560" height="7" rx="3.5" fill="#171715"/>
-    <rect class="bar" x="152" y="373" width="6.42" height="7" rx="3.5" fill="#55554f" style="animation-delay:0.71s"/>
+    <rect class="bar" x="152" y="373" width="6.26" height="7" rx="3.5" fill="#55554f" style="animation-delay:0.71s"/>
     <text x="804" y="379.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">1.1%</text>
   </g>
   <g class="fade" style="animation-delay:0.64s">
     <text x="36" y="405" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" fill="#f1eee4">Other</text>
     <rect x="152" y="398" width="560" height="7" rx="3.5" fill="#171715"/>
-    <rect class="bar" x="152" y="398" width="6.20" height="7" rx="3.5" fill="#3b3a35" style="animation-delay:0.76s"/>
+    <rect class="bar" x="152" y="398" width="6.04" height="7" rx="3.5" fill="#3b3a35" style="animation-delay:0.76s"/>
     <text x="804" y="404.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="8.8" fill="#b6b6af" text-anchor="end">1.1%</text>
   </g>
 </svg>

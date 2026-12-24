@@ -1,6 +1,6 @@
 {
  "login": "ardiansyahcaca",
- "updated_at": "2026-12-23T09:58:00Z",
+ "updated_at": "2026-12-24T07:26:50Z",
  "core": {
   "repos": 10,
   "stars": 1,
@@ -19,12 +19,12 @@
     339335
    ],
    [
-    "CSS",
-    31935
+    "Python",
+    55198
    ],
    [
-    "Python",
-    19960
+    "CSS",
+    31935
    ],
    [
     "JavaScript",
@@ -1882,12 +1882,17 @@
     "d": "2026-12-23",
     "c": 18,
     "l": 4
+   },
+   {
+    "d": "2026-12-24",
+    "c": 0,
+    "l": 0
    }
   ]
  },
  "repo_languages": {
   "ardiansyahcaca": {
-   "Python": 19960
+   "Python": 55198
   },
   "Artgram": {
    "Blade": 424390,
